@@ -1,1 +1,1 @@
-# algo7-bot
+# algo7-bo
